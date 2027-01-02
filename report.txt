@@ -1,10 +1,10 @@
-IPTV playlist test - 2027-01-01 20:02 UTC
-Tested from a GitHub server (USA). Took 261 seconds.
+IPTV playlist test - 2027-01-02 06:43 UTC
+Tested from a GitHub server (USA). Took 257 seconds.
 
 Channels tested : 1809
-Working         : 1071
-Removed (dead)  : 738
-Saved by a backup link : 147
+Working         : 1069
+Removed (dead)  : 740
+Saved by a backup link : 150
 
 Per category (working / tested):
      5 / 13    Urdu - Drama & Entertainment
@@ -15,53 +15,53 @@ Per category (working / tested):
      2 / 2     Urdu - Food, Travel & Lifestyle
      1 / 5     Urdu - Sports
     16 / 36    Urdu - News
-    16 / 27    Urdu - Religious
+    15 / 27    Urdu - Religious
      1 / 6     Pakistan - Regional (Pashto, Punjabi, Sindhi)
     23 / 39    Hindi - Movies
-    19 / 26    Hindi - Drama & Entertainment
+    18 / 26    Hindi - Drama & Entertainment
      1 / 2     Hindi - Comedy
      2 / 5     Hindi - Documentary & History
      3 / 13    Hindi - Kids & Animation
     15 / 18    Hindi - Music
      3 / 4     Hindi - Lifestyle
      1 / 7     Hindi - Sports
-    29 / 34    Hindi - General
-    44 / 79    English - Movies
+    30 / 34    Hindi - General
+    46 / 79    English - Movies
     11 / 19    English - Movies: Action & Thriller
      8 / 15    English - Movies: Horror & Sci-Fi
      6 / 16    English - Movies: Comedy, Romance & Family
-    18 / 27    English - Movies: Classics & Westerns
-    65 / 166   English - Series & Drama
-    65 / 116   English - Crime & Reality
-    21 / 54    English - Comedy
-    71 / 129   English - Entertainment
-    16 / 30    English - Classic TV
+    15 / 27    English - Movies: Classics & Westerns
+    59 / 166   English - Series & Drama
+    66 / 116   English - Crime & Reality
+    26 / 54    English - Comedy
+    72 / 129   English - Entertainment
+    17 / 30    English - Classic TV
     16 / 26    English - History
     16 / 21    English - Nature & Wildlife
-    40 / 65    English - Documentary & Science
-    62 / 110   English - Kids
-    13 / 25    English - Animation & Anime
+    43 / 65    English - Documentary & Science
+    61 / 110   English - Kids
+    12 / 25    English - Animation & Anime
     10 / 13    English - Family
-   105 / 147   English - Music
-    24 / 32    English - Food & Cooking
-   106 / 145   English - Lifestyle, Travel & Hobbies
-    82 / 122   English - General TV
-   114 / 165   English - Other Channels
-    15 / 27    World - Movie Brands (other languages)
+   108 / 147   English - Music
+    21 / 32    English - Food & Cooking
+   105 / 145   English - Lifestyle, Travel & Hobbies
+    83 / 122   English - General TV
+   113 / 165   English - Other Channels
+    13 / 27    World - Movie Brands (other languages)
 
 Why links failed (first link of each removed channel):
-   336  HTTP 429
-   155  URLError
-    86  HTTP 404
-    63  HTTP 403
+   333  HTTP 429
+   146  URLError
+    95  HTTP 404
+    64  HTTP 403
+    18  HTTP 400
     18  HTTP 502
-    17  HTTP 400
+    13  quality list broken
     13  HTTP 503
-    12  quality list broken
-    12  video segment missing
+    11  video segment missing
+     7  HTTP 500
      7  web page instead of video
      5  no video segments
-     4  HTTP 500
      3  not a video stream
      2  TimeoutError
      2  HTTP 504
@@ -77,36 +77,36 @@ Removed channels:
   [Urdu - Music] 8XM; ARY Musik
   [Urdu - Sports] One Golf; PK Sports; PTV Sports; Ten Sports Pakistan
   [Urdu - News] 7 News; 92 News HD; ARY News; Aaj News; Abb Takk; Aik News; City 41; Hum News; Kohenoor News; Lahore Rang; Metro1 News; ON News HD; PTV News; Public News; Roze News; Sindh TV News; Sky News Urdu; Such TV; Suno News HD; VSH News
-  [Urdu - Religious] Fazal TV; God Stands Kids Club TV; God Stands TV; Iqra TV; Isaac TV; MTA1 World; MTA2 Europe; MTA6 Asia; MTA7 Asia; Quran TV; Shine Star TV
+  [Urdu - Religious] Fazal TV; God Stands Kids Club TV; God Stands TV; Iqra TV; Isaac TV; MTA1 World; MTA2 Europe; MTA6 Asia; MTA7 Asia; Praise TV; Quran TV; Shine Star TV
   [Pakistan - Regional (Pashto, Punjabi, Sindhi)] AVT Khyber; Mashriq TV; Pashto 1; Rohi; Waseb TV
   [Hindi - Movies] Bflix Movies; Goldmines 2; Goldmines Action; MH One Movies; NH BollyGold; Pocket Films; Shemaroo Bollywood; Shemaroo Filmi Gaane; Sony Max; Sony Wah; Star Gold; Star Gold 2; Zee Cine Classic; Zee Cinema; Zee Cinemalu; Zee South Flix
-  [Hindi - Drama & Entertainment] Epic Parivar; Epic TV; Sony Pal; Sony SAB; Zee Dil Se; Zee Horror Nights; Zee TV
+  [Hindi - Drama & Entertainment] Epic Parivar; Epic TV; Mango; Sony Pal; Sony SAB; Zee Dil Se; Zee Horror Nights; Zee TV
   [Hindi - Comedy] Zee Comedy Nation
   [Hindi - Documentary & History] National Geographic Hindi; National Geographic Wild Hindi; Sony BBC Earth
   [Hindi - Kids & Animation] Disney Channel Hindi; Disney Junior Hindi; ETV Bal Bharat; Hungama TV; Nick Jr. Hindi; Nickelodeon Hindi; Sonic Hindi; Sony Yay!; Super Hungama; WOW Kidz
   [Hindi - Music] Andy Haryana; Deewana HD; Zing!
   [Hindi - Lifestyle] Travelxp
   [Hindi - Sports] Kabaddi 24x7; Sony Sports Ten 3 Hindi; Star Sports 2; Star Sports 2 Hindi; Star Sports 3; Star Sports Select 1
-  [Hindi - General] HSTV; Jus Hindi; Jus One; Superhitz; TV2
-  [English - Movies] AMC; AMC Europe; AXN Adria; AXN Black; CTB Perth Movies Channel; CinemaWorld; Ebony TV by Lionsgate; HBO Movies; HITS Movies; Magnificent Movies Network; Movies Now; My Cinema Europe; Paramount Movie Channel; Paramount Network; Paramount+ Picks; Pluto TV Drama; Pluto TV Drama Movies; Pluto TV Franchise Favorites; Pluto TV Icons; Pluto TV Movies; Pluto TV Spotlight; Pluto TV Staff Picks; Pluto TV Trending Now; Rakuten TV Drama Movies; Rakuten TV Top Movies; Runtime; Sony Pix; Star Movies; Star Movies Select; Star Trek Movies; Starz Cinema; Summer of Movies; The Film Detective; Thrill; USA Network
+  [Hindi - General] Jus Hindi; Jus One; Superhitz; TV2
+  [English - Movies] AMC; AMC Europe; AXN Black; CTB Perth Movies Channel; CinemaWorld; Ebony TV by Lionsgate; HBO Movies; HITS Movies; Magnificent Movies Network; Movies Now; My Cinema Europe; Paramount Movie Channel; Paramount Network; Paramount+ Picks; Pluto TV Drama; Pluto TV Drama Movies; Pluto TV Franchise Favorites; Pluto TV Icons; Pluto TV Movies; Pluto TV Spotlight; Pluto TV Staff Picks; Pluto TV Trending Now; Rakuten TV Drama Movies; Rakuten TV Top Movies; Runtime; Sony Pix; Star Movies; Star Movies Select; Starz Cinema; Summer of Movies; The Film Detective; Thrill; USA Network
   [English - Movies: Action & Thriller] AXN Crime; OSN Movies Action; Pluto TV Crime Movies; Pluto TV Reaction; Pluto TV Thrillers; Rakuten TV Action Movies; Rakuten TV Thrillers UK; Thrillers 365
   [English - Movies: Horror & Sci-Fi] More TV Sci-fi; Pluto TV Cult Films; Pluto TV Fantasy & Horror; Pluto TV Horror; Pluto TV Sci-Fi; Pluto TV Terror; Rakuten TV Sci-Fi UK
   [English - Movies: Comedy, Romance & Family] BET Comedy Movies; Pluto TV Comedy Movies; Pluto TV Family Movie Club; Pluto TV Romance; Puro Romance; Rakuten TV Comedy Movies; Rakuten TV Family Movies; Rakuten TV Romance Movies UK; Romance 365; Universal Comedy
-  [English - Movies: Classics & Westerns] 00s Replay; 70s Cinema; 80s Rewind; 90s Throwback; Cinevault 80s; Classic Movies Channel; Pluto TV Retro Action Movies; TVS Film Noir Network; Western Bound
-  [English - Series & Drama] Andromeda; Anger Management Channel; Anthony Bourdain: Parts Unknown; Avatar; Battlestar Galactica; Baywatch; Beverly Hills 90210; Beyond Belief: Fact or Fiction; Black Ink Crew; Blue Bloods; Bonanza; CSI; CSI: Miami; CSI: NY; Cagney & Lacey; Cheers; Corner Gas; Degrassi; Doc Martin; Dog the Bounty Hunter; Duck Dynasty; Dynasty; Earth: Final Conflict; Ebony TV Drama; Epic Drama; Family Ties; Farscape; Feel Good Drama; Flashpoint; Frasier; Ghost Dimension; Gunsmoke; Happy Days; Hawaii Five-O; Hell's Kitchen; Hercules: The Legendary Journeys; Homicide Hunter; Iron Chef; Ironside; JAG; Jersey Shore; Johnny Carson TV; Kentucky Educational Television; Law & Order; Life & Legend of Wyatt Earp; Location Location Location; Matlock; Million Dollar Listing; Mission Impossible; NCIS; Nash Bridges; Nashville; Nonstop Drama; Northern Exposure; Outer Vision; Pluto TV Adventure; Pluto TV FBI; Pluto TV Fantastic; Pluto TV Sanctuary; Pluto TV Sci-fi Series; Pluto TV Sitcoms; Pluto TV Tough Jobs; Rawhide; RomCom K-Drama; Rookie Blue; Scorpion; Series K Edge; Series K Heart; Series K Legacy; Silent Witness and New Tricks; Sister Sister; Six Million Dollar Man; Star Trek; Star Trek: Deep Space Nine; Star Trek: The Next Generation; Star Trek: The Original Series; Star Trek: Voyager; Stargate; Supernatural Drama; T+E; Taxi; The Addams Family; The Amazing Race; The Bionic Woman; The Bob Ross Channel; The Challenge; The Conners; The Dick Van Dyke Show; The Incredible Hulk; The Nanny; The Outer Limits; The Rifleman; The Wild Wild West; The X-Files; Three's Company; Tosh.0; Touched by an Angel; U&Alibi; Weeds & Nurse Jackie; Xena: Warrior Princess; iCarly
-  [English - Crime & Reality] 5 Cops; 5 Emergency Rescue; 5 Trucking Hell; A Haunting; A&E Crime 360; AMC Reality; All Reality by WE tv; American Crimes; Bad Girls Club; Bar Rescue; Cheaters; Cold Case Files; Confess by Nosey; Cops; Crime Beat TV; Crime Up Close; Crime and Evidence; Crimes That Shook Britain; Criminal Minds; Dance Moms; Dinner Date; Let's Make A Deal; Living With Evil; Love After Lockup; Matched Married Meet by Lifetime; Meet Marry Murder; More TV Crime; More True Crime; Most Haunted: Unseen; Murdertown; Nosey; Oxygen True Crime Archives; Pluto TV American True Crime; Pluto TV Crime; Pluto TV Storage Wars; Pluto TV True Crime; Pluto TV Wipeout; Rakuten TV Reality UK; Real Disaster Channel; Scare Tactics; Supermarket Sweep; The Biggest Loser; The First 48 by A&E; The Judge Judy Channel; The Masked Singer; The New Detectives; The Real Housewives; True Crime Network; U&Real Heroes; UnXplained Zone; Warner Bros. TV Say Yes to the Dress
-  [English - Comedy] Always Funny; America's Funniest Home Videos; BET Throwbacks; Black Family Sitcoms; British Comedy; Cheers + Frasier; Classic TV Comedy; Comedy Central; Comedy Central Animation; Comedy Central Pluto TV; Comedy Central Roast; Funny AF; Gagsnetwork; Hit Sitcoms; Humor Mill; Kevin Hart's LOL! Network; More Pluto TV Comedy; More TV Sitcoms; Planet Fun; Pluto TV Animation; Pluto TV Comedy; Ridiculousness; Sabrina The Teenage Witch; Sitcom Legends; Sketchy AF; South Park; South Park: Cartman Collection; South Park: Kenny Collection; South Park: Kyle Collection; South Park: Stan Collection; South Park: Welcome to Canada!; TV Land Sitcoms; U&Laughs
-  [English - Entertainment] 5USA; A&E; AXN White; America's Next Top Model; Auction Hunters; BBC America; BBC Brit; BET Classics Pluto TV; BET Pluto TV; Best of Dr Phil; Best of The Drew Barrymore Show; Beyond the Gates; Big Brother; Bondi Rescue; Car Chase; Colors Infinity; DCC: Making the Team; Dating Disasters; E! Keeping Up; E4; El Rey; Electric Now; Game Show Central; Geordie Shore; Hot Bench; ITV3; KIX; Kingsview TV; Lifetime Asia; Live Music; Logo Pluto TV; MTV Catfish; MTV Dating; MTV Ex On The Beach; MTV Jersey Shore; MTV Pluto TV; MTV Ridiculousness; MTV Teen Mom; MTV The Hills; MTV2; MeTV; More TV Drama; More4; OTV; Paranormal State; Pluto TV Game Shows; Pluto TV Reality; ROCK Action; ROCK Entertainment; ROCK X Stream; TMZ; Talkin Live Classics TV; The Yellow Couch with Jeremy Lynch; Tough Jobs; VH1 Queens of Reality; XPTV2; meWATCH LIVE 1; tvN Asia
-  [English - Classic TV] Classic TV Crime Drama; Classic TV Drama; Classic TV: Families; Hogan's Heroes; Pluto TV Classic TV; Pluto TV Retro Crime Drama; Pluto TV The Twilight Zone; Puto TV Classic TV Crime Drama; The Andy Griffith Show; The Beverly Hillbillies; The Carol Burnett Show; The Love Boat; Timeless TV; Wanted: Dead or Alive
+  [English - Movies: Classics & Westerns] 00s Replay; 70s Cinema; 80s Rewind; 90s Throwback; Cinevault 80s; Classic Movie Westerns; Pluto Classic Movie Westerns; Pluto TV Retro Action Movies; Pluto TV Westerns; TVS Film Noir Network; Western Bound; Western TV
+  [English - Series & Drama] Acapulco Shore; All My Children; Andromeda; Anger Management Channel; Anthony Bourdain: Parts Unknown; Avatar; Battlestar Galactica; Baywatch; Beverly Hills 90210; Beyond Belief: Fact or Fiction; Black Ink Crew; Blue Bloods; Bonanza; CSI; CSI: Miami; CSI: NY; Cagney & Lacey; Cheers; Corner Gas; Degrassi; Doc Martin; Dog the Bounty Hunter; Duck Dynasty; Dynasty; Earth: Final Conflict; Ebony TV Drama; Epic Drama; Family Ties; Farscape; Feel Good Drama; Flashpoint; Frasier; Ghost Dimension; Gunsmoke; Happy Days; Hawaii Five-O; Hell's Kitchen; Hercules: The Legendary Journeys; Homicide Hunter; Iron Chef; Jersey Shore; Johnny Carson TV; Kentucky Educational Television; Law & Order; Life & Legend of Wyatt Earp; Location Location Location; Love & Hip Hop; MacGyver; Matlock; Million Dollar Listing; Mission Impossible; NCIS; Nash Bridges; Nashville; Nonstop Drama; Northern Exposure; Outer Vision; Perry Mason; Pluto TV 80's Action; Pluto TV Adventure; Pluto TV FBI; Pluto TV Fantastic; Pluto TV Hometown Drama; Pluto TV Lives; Pluto TV Military; Pluto TV Sanctuary; Pluto TV Sci-fi Series; Pluto TV Sitcoms; Pluto TV Tough Jobs; Rawhide; RomCom K-Drama; Rookie Blue; Scorpion; Series K Edge; Series K Heart; Series K Legacy; Silent Witness and New Tricks; Sister Sister; Six Million Dollar Man; Star Trek; Star Trek: Deep Space Nine; Star Trek: The Next Generation; Star Trek: The Original Series; Star Trek: Voyager; Stargate; Supernatural Drama; T+E; Taxi; The Addams Family; The Amazing Race; The Bionic Woman; The Bob Ross Channel; The Challenge; The Conners; The Dick Van Dyke Show; The Incredible Hulk; The Nanny; The Outer Limits; The Rifleman; The Wild Wild West; The X-Files; Three's Company; Tosh.0; Touched by an Angel; U&Alibi; Weeds & Nurse Jackie; Xena: Warrior Princess
+  [English - Crime & Reality] 5 Cops; 5 Emergency Rescue; 5 Trucking Hell; A Haunting; A&E Crime 360; AMC Reality; All Reality by WE tv; American Crimes; Busted at the Border; Catfish; Cheaters; Cold Case Files; Confess by Nosey; Cops; Crime Beat TV; Crime and Evidence; Crimes That Shook Britain; Dance Moms; Dinner Date; Highway to Heaven; Let's Make A Deal; Living With Evil; Love After Lockup; Matched Married Meet by Lifetime; Meet Marry Murder; More TV Crime; More True Crime; Most Haunted: Unseen; Murdertown; Nosey; Oxygen True Crime Archives; Pluto TV American True Crime; Pluto TV Crime; Pluto TV Storage Wars; Pluto TV True Crime; Pluto TV Wipeout; Rakuten TV Reality UK; Real Disaster Channel; Scare Tactics; Supermarket Sweep; The Biggest Loser; The First 48 by A&E; The Judge Judy Channel; The Masked Singer; The New Detectives; The Real Housewives; True Crime Network; U&Real Heroes; UnXplained Zone; Warner Bros. TV Say Yes to the Dress
+  [English - Comedy] America's Funniest Home Videos; Black Family Sitcoms; British Comedy; Cheers + Frasier; Classic TV Comedy; Comedy Central; Comedy Central Animation; Comedy Central Pluto TV; Comedy Central Roast; Funny AF; Gagsnetwork; Humor Mill; Kevin Hart's LOL! Network; Laff; More Pluto TV Comedy; More TV Sitcoms; Planet Fun; Pluto TV Animation; Ridiculousness; Sabrina The Teenage Witch; Sitcom Legends; South Park: Cartman Collection; South Park: Kenny Collection; South Park: Kyle Collection; South Park: Stan Collection; South Park: Welcome to Canada!; TV Land Sitcoms; U&Laughs
+  [English - Entertainment] 5USA; A&E; AXN White; America's Next Top Model; Auction Hunters; BBC America; BBC Brit; BET Classics Pluto TV; BET Pluto TV; Best of Dr Phil; Best of The Drew Barrymore Show; Beyond the Gates; Big Brother; Bondi Rescue; Car Chase; Colors Infinity; DCC: Making the Team; Dating Disasters; E! Keeping Up; E4; El Rey; Electric Now; Game Show Central; Geordie Shore; Hot Bench; ITV3; KIX; Kingsview TV; Lifetime Asia; Live Music; Logo Pluto TV; MTV Catfish; MTV Dating; MTV Ex On The Beach; MTV Jersey Shore; MTV Pluto TV; MTV Ridiculousness; MTV Teen Mom; MTV The Hills; MTV2; MeTV; More TV Drama; More4; OTV; Paranormal State; ROCK Action; ROCK Entertainment; ROCK X Stream; TMZ; Talkin Live Classics TV; The Price Is Right; The Price Is Right: The Barker Era; The Yellow Couch with Jeremy Lynch; Tough Jobs; VH1 Queens of Reality; meWATCH LIVE 1; tvN Asia
+  [English - Classic TV] Classic TV Drama; Hogan's Heroes; Pluto TV Classic TV; Pluto TV Classic TV Variety; Pluto TV Sherlock; Pluto TV The Twilight Zone; Puto TV Classic TV Crime Drama; The Andy Griffith Show; The Beverly Hillbillies; The Carol Burnett Show; The Love Boat; Timeless TV; Wanted: Dead or Alive
   [English - History] American Pickers; Ancient Aliens; Beyond History; History; History & Warfare; Pickers & Pawn; Pluto TV Britain at War; Pluto TV History; Smithsonian Channel Selects; U&The Past
   [English - Nature & Wildlife] Dog Whisperer with Cesar Millan; National Geographic Wild; Pluto TV Animals; Terra Mater WILD; The Dog Whisperer with Caesar Millan
-  [English - Documentary & Science] 30A Loomered TV; 5 Exploring Britain; 60 Minutes; BBC Four; BritBox Mysteries; Docurama; FBI Files; ION Mystery; Ink Master; Jail; On The Case; PBS KET2; Pluto TV Alien Invasion; Pluto TV Conspiracy; Pluto TV Food; Pluto TV Paranormal; Pluto TV PetrolHeads; Pluto TV Science; Pluto TV Space; Reelz; Sensing Murder; Spike Pluto TV; Teen Mom; Total Crime; Unsolved Mysteries with Dennis Farina
-  [English - Kids] 90s Kids TV 2; Arthur; BBC Kids; Barney and Friends; CBBC; CBeebies; Caillou; Canela Kids; Disney International HD; Disney XD; Dora TV; Forever Kids; Garfield and Friends; Go Go Gadget!; H2O & Friends; JimJam; JimJam Europe; Ketchup TV; Kidoodle.TV; LEGO Kids TV; Leave it to Bryan; Little Angel's Playroom; Little Stars Universe; Max & Ruby; Minimax CEE; Mister Rogers' Neighborhood; Mona The Vampire; NCM Educational & Kids Channel; New Channel; New Channel Pop!; Nick Jr. Asia; Nick Jr. Pluto TV; Nickelodeon Asia; Nickelodeon Global; PBS Kids Eastern/Central; Peppa Pig; Pluto TV Kids; Pluto TV Retro Kid; S Corby TV; S Play Event; SpongeBob SquarePants; Strawberry Shortcake and Friends; The Raccoons; The Smurfs; Tom And Jerry; Tortues Ninja TV; Totally Turtles; Transformers TV
-  [English - Animation & Anime] Anime x HIDIVE; BBC Four/CBeebies; BBC Three/CBBC; Boruto: Naruto Next Generations; Crunchyroll; DreamWorks Channel Asia; Inuyasha; Minimax; Nickelodeon Pluto TV; Pluto TV Anime Movies; Pluto TV Retro Toons; Sailor Moon
+  [English - Documentary & Science] 30A Loomered TV; 5 Exploring Britain; 60 Minutes; BBC Four; BritBox Mysteries; Docurama; FBI Files; ION Mystery; Ink Master; Jail; PBS KET2; Pluto TV Alien Invasion; Pluto TV Conspiracy; Pluto TV PetrolHeads; Pluto TV Science; Pluto TV Space; Reelz; Sensing Murder; Spike Pluto TV; Teen Mom; Total Crime; Unsolved Mysteries with Dennis Farina
+  [English - Kids] 90's Kids; 90s Kids TV 2; Arthur; BBC Kids; Barney and Friends; CBBC; CBeebies; Caillou; Canela Kids; Disney International HD; Disney Junior; Disney XD; Dora TV; Forever Kids; Garfield and Friends; Giggle Mug; Go Go Gadget!; H2O & Friends; JimJam; JimJam Europe; Ketchup TV; Kidoodle.TV; LEGO Kids TV; Little Angel's Playroom; Minimax CEE; Mister Rogers' Neighborhood; Mona The Vampire; NCM Educational & Kids Channel; New Channel; New Channel Pop!; Nick Jr. Asia; Nick Jr. Pluto TV; Nickelodeon Asia; Nickelodeon Global; PBS Kids Eastern/Central; Peppa Pig; Pluto TV Kids; Pluto TV Retro Kid; S Corby TV; S Play Event; SpongeBob SquarePants; Strawberry Shortcake and Friends; TeenNick; The Raccoons; The Smurfs; Tom And Jerry; Tortues Ninja TV; Totally Turtles; Transformers TV
+  [English - Animation & Anime] Anime x HIDIVE; BBC Four/CBeebies; BBC Three/CBBC; Boruto: Naruto Next Generations; Crunchyroll; DreamWorks Channel Asia; Inuyasha; Minimax; Nickelodeon Pluto TV; Pluto TV Anime Movies; Pluto TV Retro Toons; Sailor Moon; Yu-Gi-Oh!
   [English - Family] Asia TV; Discovery Family; Hallmark Channel
-  [English - Music] ACW UG TV; AXS TV; Canela Hits; Canela Music Presents; Classica; DanceTV EDM Mainstage; DanceTV Minimal Tech; GMTV; HMTV; MBC Loud; Mezzo; Mezzo Live; Music Box 80s; Music Box Classic; Music Box Dance; Music Box Hits; Music Box Sexy; Soundcity TV; Stryk TV; That's 70s; That's 80s; VH1; Vevo '70s; Vevo '80s; Vevo '90s; Vevo 2010s; Vevo 2K; Vevo Country; Vevo Hip Hop; Vevo R&B; Vevo Regional Mexicano; Vevo Retro Rock; Vevo Rock; XITE 80s Flashback; XITE 90's Throwback; XITE Celebrates; XITE Classic Country; XITE Hits; XITE Just Chill; XITE Reggae Vibes; XITE Rock x Metal; Yo! MTV
-  [English - Food & Cooking] America's Test Kitchen; Best of Bobby Flay by Food Network; Chef vs Chef by Food Network; Delicious Eats by Food Network; Drool; Gordon Ramsay's Hell's Kitchen; Top Chef; Travel & Food TV
-  [English - Lifestyle, Travel & Hobbies] ATXN3; BBC Lifestyle; CTV Life Channel; Channel S; Chip & Jo: Feels Like Home by Magnolia Network; Cigar TV; Cottage Life; Donut; FNX; Fashion Finds; Fashion TV; Fashion&LifeStyle; FashionTV Asia; FashionTV Europe; Global Trekker; Income Property; Jamaica Travel Channel; KTV 2; Kaloopy TV; Magnolia Network; Maldives TV; Monte Carlo Digital Television; Motorvision; MyZen Wellbeing TV; NYXT; Pardesi TV; Pluto TV Cars; Property Brothers; RFD-TV; Relic Hunter; Reno Duo; Reno Rehab; Rustic Retreats; Space Live powered by sen; Spike Outdoors; TV Warehouse; Tanzania Safari Channel; Tastemade Smokehouse; Ultimate Builds
-  [English - General TV] ATXN2; AuroraTV; BBC One; BBC Scotland; BBC Three; BBC Two; BBC UHD 1; BBC UHD 2; BBC UHD 3; BBC UHD 4; CHCH-DT; CTB Perth; CTV 2 Atlantic; GCO.tv; GTV; Hala London; ITV1; ITV2; ITV4; KRC TV; Kantipur TV; Little Guyana TV; Littleton 8 TV; NCM Main Channel; NCTV79; NTV7; OSBC TV; S Metro TV; SF Commons 29; SF Commons 76; Smash TV; TBCN; TV BRICS English; Tele Pam; The Burbank Channel; UTV Africa; VCAT; VSCTV; Waffi TV; Yobe TV
-  [English - Other Channels] AMC Cupid; Adinkra TV; Aftershock; CNV/Montreal; Comercio TV; Cool Summer Channel; El Rey Rebel; Everyday Refresh; Extrema TV; Flow Caribe; Golden Boy; GrowthDay Network; H20 TV; Haz Clic!; Icons Unearthed+; Laff More; Life Minute; Love Stories TV; MBC; Monkey; Oxygen; PLL Network; PixL TV; Plus TLT; Pomona Internet Streaming Channel; RigTV; Shockwave; Sony One Competencias; Starz Encore Spanish; Super Channel Hearties; TV One; TVC; Talking Pictures TV; That's TV; The Therapy Crouch; TidPix-Authentically African; Together TV; Tony Robbins Network; Trigger; U&W; Uvagut TV; Viasat 3; Viasat 6; Viasat2; Victory+; Warner Bros. TV Sweet Escapes; Weird or What? With William Shatner; Whose Line Is It Anyway?; Zee TV Asia Pacific; Zoomer TV; truTV
-  [World - Movie Brands (other languages)] AXN (Portugal); AXN Asia (Singapore); AXN Movies (Spain); AXN Spin (Poland); Canal+ Cinemas (France); Film1 Action (Netherlands); Film1 Drama (Netherlands); Film1 Family (Netherlands); Film1 Premiere (Netherlands); Star Movies (Portugal); Star Movies (Slovenia); TNT Series Latin America
+  [English - Music] ACW UG TV; AXS TV; Canela Hits; Canela Music Presents; DanceTV EDM Mainstage; DanceTV Minimal Tech; GMTV; HMTV; MBC Loud; MTV Biggest Pop; MTV Classic; MTV Spankin' New; Mezzo; Mezzo Live; Music Box 80s; Music Box Classic; Music Box Dance; Music Box Hits; Music Box Sexy; Soundcity TV; Stryk TV; That's 70s; That's 80s; VH1; Vevo '80s; Vevo 2010s; Vevo 2K; Vevo Hip Hop; Vevo Retro Rock; Vevo Rock; XITE 80s Flashback; XITE 90's Throwback; XITE Celebrates; XITE Classic Country; XITE Hits; XITE Just Chill; XITE Reggae Vibes; XITE Rock x Metal; Yo! MTV
+  [English - Food & Cooking] America's Test Kitchen; Best of Bobby Flay by Food Network; Chef vs Chef by Food Network; Delicious Eats by Food Network; Drool; Gordon Ramsay's Hell's Kitchen; Home Cooking by Food Network; Kitchen Battles; No Reservations; Top Chef; Travel & Food TV
+  [English - Lifestyle, Travel & Hobbies] ATXN3; BBC Lifestyle; CTV Life Channel; Channel S; Chip & Jo: Feels Like Home by Magnolia Network; Cigar TV; Cottage Life; Donut; FNX; Fashion Finds; Fashion TV; Fashion&LifeStyle; FashionTV Asia; FashionTV Europe; Fixers and Flippers; Global Trekker; Income Property; Jamaica Travel Channel; KTV 2; Kaloopy TV; Magnolia Network; Maldives TV; Monte Carlo Digital Television; Motorvision; MyZen Wellbeing TV; NYXT; Pardesi TV; Pluto TV Cars; Property Brothers; RFD-TV; Relic Hunter; Reno Duo; Reno Rehab; Rustic Retreats; Space Live powered by sen; Spike Outdoors; TV Warehouse; Tanzania Safari Channel; Tastemade Smokehouse; Ultimate Builds
+  [English - General TV] ATXN2; AuroraTV; BBC One; BBC Scotland; BBC Three; BBC Two; BBC UHD 1; BBC UHD 2; BBC UHD 3; BBC UHD 4; CHCH-DT; CTB Perth; CTV 2 Atlantic; GCO.tv; GTV; ITV1; ITV2; ITV4; KRC TV; Kantipur TV; Latest TV; Little Guyana TV; Littleton 8 TV; NCM Main Channel; NCTV79; NTV7; OSBC TV; S Metro TV; SF Commons 29; SF Commons 76; Smash TV; TBCN; Tele Pam; The Burbank Channel; UTV Africa; VCAT; VSCTV; Waffi TV; Yobe TV
+  [English - Other Channels] AMC Cupid; Adinkra TV; Aftershock; Beach Day; CNV/Montreal; Comercio TV; Cool Summer Channel; El Rey Rebel; Everyday Refresh; Extrema TV; Flow Caribe; Golden Boy; GrowthDay Network; H20 TV; Haz Clic!; Icons Unearthed+; Laff More; Life Minute; Love Stories TV; MBC; Monkey; Oxygen; PLL Network; PixL TV; Plus TLT; Pomona Internet Streaming Channel; RigTV; Shockwave; Sony One Competencias; Starz Encore Spanish; Super Channel Hearties; TV One; TVC; Talking Pictures TV; That's TV; The Therapy Crouch; TidPix-Authentically African; Together TV; Tony Robbins Network; Trigger; U&W; Uvagut TV; Viasat 3; Viasat 6; Viasat2; Victory+; Warner Bros. TV Sweet Escapes; Weird or What? With William Shatner; Whose Line Is It Anyway?; Zee TV Asia Pacific; Zoomer TV; truTV
+  [World - Movie Brands (other languages)] AXN (Brazil); AXN (Portugal); AXN Asia (Singapore); AXN Movies (Spain); AXN Spin (Poland); Canal+ Cinemas (France); Film1 Action (Netherlands); Film1 Drama (Netherlands); Film1 Family (Netherlands); Film1 Premiere (Netherlands); Sony Movies (Brazil); Star Movies (Portugal); Star Movies (Slovenia); TNT Series Latin America
